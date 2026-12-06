@@ -6,7 +6,7 @@ import pyautogui
 
 pyautogui.FAILSAFE = True
 
-# 遊戲或啟動器路徑（請改成你電腦上的實際路徑）
+# 遊戲執行檔路徑（請改成你電腦上的實際路徑）
 GAME_PATH = r"C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe"
 
 
@@ -65,15 +65,15 @@ def main():
     #print(f"等待隨機開場延遲 {startup_delay} 秒...")
     #time.sleep(startup_delay)
 
-    # 1. 啟動遊戲啟動器
-    print("正在啟動 HoYoPlay...")
+    # 1. 直接啟動遊戲執行檔
+    print("正在啟動《絕區零》遊戲...")
     os.startfile(GAME_PATH)
     random_sleep(14.5, 20.0)
 
-    # 2. 點擊啟動器的「開始遊戲」
+    # 2. 點擊遊戲畫面上的第一個進入按鈕
     if not wait_and_click("images/enter_game.png", timeout=60):
         return
-    print("登入完成，等待遊戲載入中...")
+    print("已點擊進入按鈕，等待遊戲載入中...")
     random_sleep(10.0, 12.0)
     # 3. 等待遊戲載入，點擊進入遊戲
     if not wait_and_click("images/enter_game.png", timeout=180):
