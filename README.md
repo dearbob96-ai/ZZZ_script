@@ -1,6 +1,6 @@
 # ZZZ_script
 
-Python 腳本，用於啟動《絕區零》並嘗試領取每日小月卡獎勵。
+Python 腳本，直接啟動《絕區零》遊戲執行檔，並嘗試領取每日小月卡獎勵；不需透過 HoYoPlay 或其他啟動器。
 
 ## 使用前準備
 
@@ -18,7 +18,7 @@ Python 腳本，用於啟動《絕區零》並嘗試領取每日小月卡獎勵�
   images/monthly_card.png
   ```
 
-- 開啟 `auto_zzz.py`，將 `GAME_PATH` 改為電腦上遊戲執行檔的完整路徑。
+- 開啟 `auto_zzz.py`，將 `GAME_PATH` 設為電腦上《絕區零》遊戲執行檔（例如 `ZenlessZoneZero.exe`）的完整路徑，不是啟動器路徑。
 - 執行時請保持遊戲畫面可見，並盡量使用製作截圖時相同的解析度、縮放比例及畫面語言，讓圖片辨識較可靠。
 
 ## 執行方式
@@ -31,9 +31,9 @@ python auto_zzz.py
 
 ## 程式執行步驟
 
-1. 啟動 `GAME_PATH` 指定的遊戲執行檔，等待約 15–20 秒。
-2. 尋找 `images/enter_game.png`，找到後點擊「開始遊戲」；最多等待 60 秒。
-3. 等待遊戲載入約 10–12 秒，再尋找同一張 `enter_game.png` 並點擊進入遊戲；最多等待 180 秒。
+1. 直接啟動 `GAME_PATH` 指定的遊戲執行檔，等待約 15–20 秒。
+2. 尋找 `images/enter_game.png`，找到後點擊遊戲畫面上的對應按鈕；最多等待 60 秒。
+3. 等待遊戲載入約 10–12 秒，再尋找同一張 `enter_game.png` 並點擊；最多等待 180 秒。
 4. 尋找 `images/monthly_card.png` 並點擊領取；最多等待 120 秒。若找到，稍候後會點擊提示附近以關閉獎勵提示。
 5. 使用 `taskkill` 強制關閉 `ZenlessZoneZero.exe`。
 
